@@ -1,0 +1,27 @@
+<script>
+    let nomesProdutos = ["Celular", "TV", "Carregador", "Fone de ouvido com fio", "Fone de ouvido sem fone", "Teclado", "Mouse", "Capa de celular", "Pelicula de celular", "Headset"];
+    let codProduto = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+    let precoProduto = [1200, 2000, 150, 10, 30, 180, 50, 20, 100, 300];
+
+    for(let i = 0; i < nomesProdutos.length; i++) {
+        console.log("O produto: " + nomesProdutos[i] + " com o codigo de produto: " + codProduto[i] + "\nTem o preço de: " + precoProduto[i] + "R$" + "\n\n")
+    }
+
+    console.log("-------------------------------\n\n")
+    console.log("Relatório sobre os produtos que sofrerão aumento\n\n");
+
+    for(let j = 0; j < nomesProdutos.length; j++) {
+        if(precoProduto[j] > 1000 && codProduto[j] % 2 === 0) {
+            console.log("O produto: " + nomesProdutos[j] + " Por ter o código par e seu preço ser maior que R$1000 terá um aumento de 20%\nAntes de: R$" + precoProduto[j] + "\nAgora de: R$" + (precoProduto[j] * 1.2) + "\n\n")
+        }
+        else if(precoProduto[j] > 1000) {
+            console.log("O produto: " + nomesProdutos[j] + " por ter o preço maior que R$1000, terá um aumento de 10%\nAntes de: R$" + precoProduto[j] + "\nAgora de: R$" + Math.trunc(precoProduto[j] * 1.1) + "\n\n" )
+        }
+        else if(codProduto[j] % 2 === 0) {
+            console.log("O produto: " + nomesProdutos[j] + " por ter o código de produto par, terá um aumento de 15%\nAntes de: R$" + precoProduto[j] + "\nAgora de: R$" + Math.trunc(precoProduto[j] * 1.15) + "\n\n")
+        }
+        else {
+            console.log("")
+        }
+    }
+</script>

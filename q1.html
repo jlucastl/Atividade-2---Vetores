@@ -1,0 +1,12 @@
+<script>
+    let carros = ["Fusca ", "Gol ", "Vectra ", "Corola ", "BMW "]
+    let consumo = [100, 150, 200, 250, 300]
+
+    for(let i = 0; i < carros.length; i++) {
+        console.log("O carro: " + carros[i] + "\nConsume: " + (Math.trunc(1000 / consumo[i])) + "L de combustível" + "\nEm uma corrida de 1.000km")
+    }
+    for(let j = 0; j < consumo.length; j++) {
+        let indice = Math.min(...consumo)
+        console.log("O carro mais economico é: " + carros[0] + "\nCom: " + Math.min(...consumo) + "L/KM\n\n")
+    }   
+</script>

@@ -1,0 +1,23 @@
+<script>
+let num = [5, 12, 4, 7, 10, 3, 2, 6, 23, 16];
+let divis = [3, 11, 5, 8, 2];
+
+console.log("Num  ", num.join(" "));
+console.log("      ", [...num.keys()].map(i => i + 1).join(" "));
+console.log("\nDivis", divis.join(" "));
+console.log("      ", [...divis.keys()].map(i => i + 1).join(" "));
+console.log();
+
+num.forEach((n) => {
+    console.log(`Número ${n}`);
+    let achou = false;
+    divis.forEach((d, j) => {
+        if (n % d === 0) {
+            console.log(`Divisível por ${d} na posição ${j + 1}`);
+            achou = true;
+        }
+    });
+    if (!achou) console.log("Não possui divisores no segundo vetor");
+    console.log();
+});
+</script>

@@ -1,0 +1,34 @@
+<script>
+    let nomes = ["Fernando", "Caio", "Luis Afonso", "Luis Guilherme", "João Lucas"];
+    let salario = [800, 700, 850, 900, 790]
+    let tempTrabalho = [8, 6, 6, 8, 6]
+
+    console.log("Os seguintes funcionários não receberão aumento:\n\n")
+    for(let i = 0; i < nomes.length; i++) {
+        if(tempTrabalho[i] <= 5 && salario[i] > 800) {
+            console.log(nomes[i])
+        
+        }
+
+    }
+
+    console.log("\n\nOs seguintes funcionários receberão aumento")
+
+    for(let j = 0; j < nomes.length; j++) {
+        if(tempTrabalho[j] > 5 && salario[j] < 800) {
+            console.log(nomes[j] + " por ter um tempo de trabalho maior que 5\ne receber um salario de R$800 teve um aumento de 35%\nO salario de antes: " + salario[j] + "\nagora de: " + Math.trunc(salario[j] * 1.35) + "\n\n")
+        }
+
+        else if(tempTrabalho[j] > 5) {
+            console.log(nomes[j] + " por ter um tempo de trabalho maior que 5\nteve um aumento de 25%\nO salario de antes: " + salario[j] + "\nagora de: " + Math.trunc(salario[j] * 1.25) + "\n\n")
+        }
+
+        else if(salario[j] < 800) {
+            console.log(nomes[j] + " por ter um salario de R$800 teve um aumento de 15%\nO salario de antes: " + salario[j] + "\nagora de: " + Math.trunc(salario[j] * 1.15) + "\n\n")
+        }
+
+        else {
+            console.log('...')
+        }
+    }
+</script>

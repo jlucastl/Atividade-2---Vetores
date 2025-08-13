@@ -1,0 +1,25 @@
+<script>
+    let nomes = ["Carlos", "Renato", "Marcelo", "Marcos", "Kaique", "João", "Luís", "Pedro"]
+    let totalVendas = [10, 13, 15, 9, 7, 10, 11, 12, 5, 5]
+    let percComicao = [1.2, 1.1, 1.3, 1.2, 1.4, 1.1, 1.1, 1.2, 1.1, 1.2]
+    
+    let contador = 0;
+    let somador = [];
+    for(let i = 0; i < nomes.length; i++) {
+        console.log(nomes[i] + ", Receberá de comissão: R$" + Math.trunc(totalVendas[i] * percComicao[i]) + "\n\n")
+    }
+
+    console.log("---------------------------------------")
+
+    for(let j = 0; j < nomes.length; j++) {
+        console.log(nomes[j] + ", Teve um total de vendas de: " + totalVendas[j] + "\n\n")
+    }
+
+    console.log("---------------------------------------")
+
+    for(let k = 0; k < nomes.length; k++) {
+        somador.push((Math.trunc(totalVendas[k] * percComicao[k])))
+    }
+    console.log("O maior valor a receber é de:\n\n" + nomes[somador.indexOf(Math.max(...somador))] + ", R$" + Math.max(...somador))
+    console.log("\nO menor valor a receber é de:\n\n" + nomes[somador.indexOf(Math.min(...somador))] + "\ R$" + Math.min(...somador))
+</script>

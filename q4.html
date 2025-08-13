@@ -1,0 +1,38 @@
+<script>
+    let codigo = [];
+    let total = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+    let codCliente = [];
+    
+    let sorteadorCliente = 0;
+    let sorteadorCod = 0;
+    let sorteadorTotal = 0;
+
+    for(let i = 0; i < total.length; i++) {
+        sorteadorCliente = Math.floor(Math.random() * 10);
+        codCliente.push(sorteadorCliente)
+    }
+
+    for(let j = 0; j < total.length; j++) {
+        sorteadorCod = Math.floor(Math.random() * 15) + 1
+        codigo.push(sorteadorCod)
+    }
+
+    for(let k = 0; k < codigo.length; k++) {
+        if(codigo[k] > 10) {
+            console.log("O codigo de produto é inexistente\n\n")
+        }
+        else {
+            console.log("Pedido Realizado com sucesso!")
+            console.log("O cliente: " + codCliente[k] + "\nQuer o pedido: " + codigo[k] + "\nO pedido " + codigo[k] + " tem em estoque: " + total[codigo[k] - 1] + "\n\n--------------------------------------")
+        }
+    }
+    for(let l = 0; l < total.length; l++) {
+        if(codigo[l] > 10) {
+            console.log("")
+        }
+        else {
+        console.log("\n\nO pedido número: " + codigo[l] + "\nteve o estoque atualizado\nantes de: " + total[codigo[l]] + "\nAgora de: " + (total[codigo[l]] - 1))
+        total[codigo[l]] = total[codigo[l]] - 1
+    }
+}
+</script>

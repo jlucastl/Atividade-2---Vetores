@@ -1,0 +1,31 @@
+<script>
+    let nomes = ["Dário", "Marcos", "Davi", "Leticia", "Daniele", "Italo", "Mateus"];
+    let mediaFinal = [5, 3, 10, 6, 7, 4, 8]
+    let notaExFinal = 0;
+
+    let media = 0;
+
+    console.log(nomes[mediaFinal.indexOf(Math.max(...mediaFinal))] + " teve a maior nota")
+    console.log("--------------------\n\n")
+    
+    for(let j = 0; j < nomes.length; j++) {
+        if(mediaFinal[j] >= 7) {
+            console.log(nomes[j] + " Foi aprovado direto\n\n")
+        }
+    }
+    console.log("ALUNOS EM EXAME FINAL --------------\n\n")
+
+    for(let i = 0; i < nomes.length; i++) {
+        if(mediaFinal[i] < 7) {
+            console.log("O aluno: " + nomes[i] + " Tem a média final de: " + mediaFinal[i] + "\nele precisa de: " + Math.abs(mediaFinal[i] - 10) + " para passar\n" )
+            notaExFinal = Number(prompt("Quanto " + nomes[i] + " Tirou?"))
+                if(((notaExFinal + mediaFinal[i]) / 2) >= 5 )  {
+                    console.log(nomes[i] + " Foi aprovado\n\n")
+                }
+                else {
+                    console.log(nomes[i] + " Foi reprovado\n\n")
+                }
+    }
+}
+</script>
+notaExFinal = Number(prompt("Qual a nota o aluno: " + nomes[i] + " Tirou?"))

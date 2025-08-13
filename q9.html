@@ -1,0 +1,13 @@
+<script>
+    let A = [1, 2, 3, 4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]
+    let B = ["um", "dois","tres","quatro","cinco","seis","sete","oito","nove","dez","onze","doze","treze","catorze","quinze","dezesseis","dezessete","dezoito","dezenove","vinte"]
+
+    for(let i = 0; i < 20; i++) {
+        console.log("O elemento " + i + " no array A é: " + A[i] + "\n\nE o " + (B.length - i) + "º elemento do array B é: " + B[(B.length - 1) - i] + "\n\n")
+    }
+    console.log("---------------------------------------------------")
+    for(let j = 0; j < 20; j++) {
+
+        console.log("O elemento " + j + " no array A é: " + B[(B.length - 1) -j] + "\nE o elemento " + (B.length - j) + " é: " + A[j] + "\n\n")
+    }
+</script>
